@@ -1,5 +1,5 @@
 {
-  "name": "mon-logiciel",
+  "name": "Evolu_Market",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -13,5 +13,6 @@
     "prettier": "^3.0.0",
     "turbo": "^2.0.0",
     "typescript": "^5.0.0"
-  }
+  },
+  "packageManager": "pnpm@6.32.4"
 }
