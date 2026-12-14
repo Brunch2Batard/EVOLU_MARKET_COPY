@@ -7,7 +7,7 @@ dist/
 build/
 coverage/
 .turbo/
-*.tsbuildinfo
+apps/api/tsconfig.build.tsbuildinfo
 
 # Environment variables and secrets
 .env
@@ -55,3 +55,6 @@ apps/api/.env
 .agents/
 .windsurf/
 .claude/
+
+# Local agent skills
+apps/api/skills-lock.json
