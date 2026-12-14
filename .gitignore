@@ -7,7 +7,7 @@ dist/
 build/
 coverage/
 .turbo/
-apps/api/tsconfig.build.tsbuildinfo
+*.tsbuildinfo
 
 # Environment variables and secrets
 .env
