@@ -7,6 +7,7 @@ dist/
 build/
 coverage/
 .turbo/
+*.tsbuildinfo
 
 # Environment variables and secrets
 .env
@@ -45,3 +46,12 @@ apps/mobile/android/app/build/
 # Temporary files
 .tmp/
 .cache/
+
+# Secrets locaux
+infrastructure/docker/.env
+apps/api/.env
+
+#config tools
+.agents/
+.windsurf/
+.claude/
