@@ -1,7 +1,9 @@
+name: evolu_market_copy
+
 services:
   postgres:
     image: postgres:18
-    container_name: EVOLU_MARKET_POSTGRES
+    container_name: EVOLU_MARKET_COPY_POSTGRES
     restart: unless-stopped
 
     environment:
@@ -13,7 +15,7 @@ services:
       - "127.0.0.1:${POSTGRES_PORT}:5432"
 
     volumes:
-      - postgres_data:/var/lib/postgresql
+      - postgres_copy_data:/var/lib/postgresql
 
     healthcheck:
       test:
@@ -25,4 +27,4 @@ services:
       start_period: 10s
 
 volumes:
-  postgres_data:
+  postgres_copy_data:
